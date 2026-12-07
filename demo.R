@@ -1,3 +1,4 @@
+#
 # 2 generating regimes, low reference persistence and explicit Gustafson flag.
 # Run from the project directory, optionally one section at a time in RStudio.
 source("load.R")
